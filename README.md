@@ -2,6 +2,8 @@
 
 Windows 화면에 항상 떠 있는 작은 Claude 구독 사용량 위젯입니다. 5시간 한도와 주간 한도의 사용률, 초기화까지 남은 시간을 보여줍니다.
 
+> Anthropic이 만들거나 보증하는 공식 도구가 아닌 개인 프로젝트입니다. Claude는 Anthropic의 상표입니다.
+
 - **드래그**: 이동(위치 저장) · **더블클릭**: 새로고침 · **우클릭**: 메뉴 · **마우스 올리기**: 상세 정보
 - 막대 색: 사용률 70% 미만 초록, 70% 이상 노랑, 90% 이상 빨강
 - 값이 흐리게 보이면 최근 조회가 실패해 이전 값을 표시하는 상태입니다.
@@ -23,3 +25,7 @@ Windows 화면에 항상 떠 있는 작은 Claude 구독 사용량 위젯입니�
 dotnet publish src -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o dist
 dotnet run --project tests -- --live
 ```
+
+## 라이선스
+
+[MIT](LICENSE)
